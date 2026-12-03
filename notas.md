@@ -1,1 +1,1 @@
-Primera versión creada desde mi servidor MCP.
+Segunda versión: actualización realizada desde MCP.
